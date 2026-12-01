@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+faiss-cpu
+sentence-transformers
+python-docx
+groq
+prophetopenpyxl
