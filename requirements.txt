@@ -6,4 +6,5 @@ faiss-cpu
 sentence-transformers
 python-docx
 groq
-prophetopenpyxl
+prophet
+openpyxl
